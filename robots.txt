@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://shaheenparween.github.io/shaheenparveenofficial/sitemap.xml
